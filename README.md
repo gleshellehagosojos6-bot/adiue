@@ -133,6 +133,7 @@ Sa Firebase edition, ang **sariling speech feature ng browser** ang gamit sa ðŸŽ
 | [Data Storage at ERD](Data%20Storage%20and%20ERD.zip) | Entity dictionary, hash chain at death trigger state. |
 | [AI-Use Log at AI Design Note](AI-Use%20Log%20and%20AI%20Design%20Note.zip) | Modelo, mga tool, instructions at talaan ng paggamit ng AI. |
 | [Product Backlog](ADLIEU_Product_Backlog.zip) | 20 task ayon sa MoSCoW, may owner at status. |
+| [Test Cases](https://github.com/ingridbermeo25/Adieu-test-cases) | Test plan at test cases ng QA para sa mga core feature. |
 
 ## Mga tala
 
