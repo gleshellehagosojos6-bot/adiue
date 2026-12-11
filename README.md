@@ -125,6 +125,15 @@ Sa Firebase edition, ang **sariling speech feature ng browser** ang gamit sa ðŸŽ
 | [GitIngest](https://gitingest.com/gleshellehagosojos6-bot/adiue) | Buod ng buong repo bilang text (folder structure at laman ng mga file). Madaling i-review o i-paste sa AI. |
 | [GitDiagram](https://gitdiagram.com/gleshellehagosojos6-bot/adiue) | Awtomatikong architecture diagram ng repo: Hosting, web app, Firebase adapter, Cloud Functions, Firestore at Anthropic API. |
 
+## Dokumentasyon
+
+| Dokumento | Laman |
+|---|---|
+| [Project Proposal at System Requirements](Project%20Proposal%20and%20System%20Requirements.zip) | Layunin, mga user, functional at non-functional requirements, scope at limitasyon. |
+| [Data Storage at ERD](Data%20Storage%20and%20ERD.zip) | Entity dictionary, hash chain at death trigger state. |
+| [AI-Use Log at AI Design Note](AI-Use%20Log%20and%20AI%20Design%20Note.zip) | Modelo, mga tool, instructions at talaan ng paggamit ng AI. |
+| [Product Backlog](ADLIEU_Product_Backlog.zip) | 20 task ayon sa MoSCoW, may owner at status. |
+
 ## Mga tala
 
 - Kapag hindi pa napapalitan ang config, gumagana pa rin ang app pero sa browser lang naka-save ang data, at may paalala sa itaas.
