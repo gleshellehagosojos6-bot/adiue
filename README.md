@@ -118,6 +118,13 @@ cd functions && node --test test/*.test.js
 
 Sa Firebase edition, ang **sariling speech feature ng browser** ang gamit sa 🎙️ Speak at 🔊 Listen (Web Speech API). Pinakamahusay ito sa Chrome at Edge. Kapag hindi suportado ng browser, kusang nawawala ang mga button.
 
+## Mga link at sources
+
+| Link | Para saan |
+|---|---|
+| [GitIngest](https://gitingest.com/gleshellehagosojos6-bot/adiue) | Buod ng buong repo bilang text (folder structure at laman ng mga file). Madaling i-review o i-paste sa AI. |
+| [GitDiagram](https://gitdiagram.com/gleshellehagosojos6-bot/adiue) | Awtomatikong architecture diagram ng repo: Hosting, web app, Firebase adapter, Cloud Functions, Firestore at Anthropic API. |
+
 ## Mga tala
 
 - Kapag hindi pa napapalitan ang config, gumagana pa rin ang app pero sa browser lang naka-save ang data, at may paalala sa itaas.
