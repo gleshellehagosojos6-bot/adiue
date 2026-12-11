@@ -134,6 +134,7 @@ Sa Firebase edition, ang **sariling speech feature ng browser** ang gamit sa ðŸŽ
 | [AI-Use Log at AI Design Note](AI-Use%20Log%20and%20AI%20Design%20Note.zip) | Modelo, mga tool, instructions at talaan ng paggamit ng AI. |
 | [Product Backlog](ADLIEU_Product_Backlog.zip) | 20 task ayon sa MoSCoW, may owner at status. |
 | [Test Cases](https://github.com/ingridbermeo25/Adieu-test-cases) | Test plan at test cases ng QA para sa mga core feature. |
+| [Task Board (Kaneo)](https://github.com/merrsagutlay/Task-Kaneo) | Mga task ng team (Scrum) ni Merssa Gutlay, ang Documentator. |
 
 ## Mga tala
 
