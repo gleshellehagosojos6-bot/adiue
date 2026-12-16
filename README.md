@@ -132,7 +132,7 @@ Sa Firebase edition, ang **sariling speech feature ng browser** ang gamit sa ðŸŽ
 | [Test Cases](https://github.com/ingridbermeo25/Adieu-test-cases) | Test plan at test cases ng QA para sa mga core feature. |
 | [Task Board (Kaneo)](https://github.com/merrsagutlay/Task-Kaneo) | Mga task ng team (Scrum) ni Merssa Gutlay, ang Documentator. |
 | [My Task (UI/UX)](https://github.com/CesistaJackielyn/my-task) | Mga task ni Jackielyn Cesista, ang UI/UX ng team. |
-| [ADIEU Prototype (Figma)](https://www.figma.com/design/2c4OuGaCVwyMu9IM25Oar5/ADIEU-Prototype) | Design at prototype ng mga screen ng app. |
+| [ADIEU Prototype](https://github.com/Rie1256/ADLIEU_PROTOTYPE/blob/main/README.md) | Our prototype. |
 
 ## Mga tala
 
