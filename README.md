@@ -133,6 +133,7 @@ Sa Firebase edition, ang **sariling speech feature ng browser** ang gamit sa ðŸŽ
 | [Task Board (Kaneo)](https://github.com/merrsagutlay/Task-Kaneo) | Mga task ng team (Scrum) ni Merssa Gutlay, ang Documentator. |
 | [My Task (UI/UX)](https://github.com/CesistaJackielyn/my-task) | Mga task ni Jackielyn Cesista, ang UI/UX ng team. |
 | [ADIEU Prototype](https://github.com/Rie1256/ADLIEU_PROTOTYPE/blob/main/README.md) | Our prototype. |
+| [ADIEU Presentation](https://github.com/Rie1256/ADLIEU_PDF) | The team's final presentation (11 slides): system architecture, six components, Constellation, Adieu AI, testing, demo, and lessons learned. |
 
 ## Mga tala
 
